@@ -31,6 +31,33 @@
 ## Аргумент переменной длины можно использовать в сочетании с обычными параметрами, но важно соблюдать условие: аргумент переменной длины должен находится на последнем месте в списке параметров метода, иначе будет выведена ошибка и программа не скомпилируется.
 
 # 7. Приведите пример метода на языке java, который принимает два числа и возвращает их сумму.
+import java.util.Scanner;
+
+### class Main {
+    ### public static void main(String[] args) {
+        ### Scanner scanner = new Scanner(System.in);
+        ### int a = scanner.nextInt();
+        ### int b = scanner.nextInt();
+      ###  System.out.println(a + b);
+    }
+}
+8. Приведите пример метода на языке java, который принимает два числа и возвращает большее из них.
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        int a = scanner.nextInt();
+        int b = scanner.nextInt();
+        if (a > b) {
+            System.out.println(a);
+        } else {
+            System.out.println(b);
+        }
+    }
+}
+
+
+
 
 
 
