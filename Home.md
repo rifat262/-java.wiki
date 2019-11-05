@@ -34,27 +34,27 @@
 import java.util.Scanner;
 
 ### class Main {
-    ### public static void main(String[] args) {
-        ### Scanner scanner = new Scanner(System.in);
-        ### int a = scanner.nextInt();
-        ### int b = scanner.nextInt();
-      ###  System.out.println(a + b);
-    }
-}
-8. Приведите пример метода на языке java, который принимает два числа и возвращает большее из них.
-import java.util.Scanner;
-class Main {
-    public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        int a = scanner.nextInt();
-        int b = scanner.nextInt();
-        if (a > b) {
-            System.out.println(a);
-        } else {
-            System.out.println(b);
-        }
-    }
-}
+###     public static void main(String[] args) {
+###          Scanner scanner = new Scanner(System.in);
+###         int a = scanner.nextInt();
+###          int b = scanner.nextInt();
+###       System.out.println(a + b);
+###     }
+### }
+# 8. Приведите пример метода на языке java, который принимает два числа и возвращает большее из них.
+### import java.util.Scanner;
+### class Main {
+###     public static void main(String[] args) {
+###         Scanner scanner = new Scanner(System.in);
+###         int a = scanner.nextInt();
+###         int b = scanner.nextInt();
+###         if (a > b) {
+###             System.out.println(a);
+###         } else {
+###             System.out.println(b);
+###         }
+###     }
+### }
 
 
 
